@@ -17,7 +17,7 @@ Server URL: `https://mcp.pyxmark.com/mcp` (Streamable HTTP). No sign in and no k
 
 <p><a href="https://cursor.com/en/install-mcp?name=pyxmark&config=eyJ1cmwiOiJodHRwczovL21jcC5weXhtYXJrLmNvbS9tY3AifQ%3D%3D"><img src="https://img.shields.io/badge/Install_in-Cursor-000000?style=flat-square" alt="Install in Cursor"></a> <a href="https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522pyxmark%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.pyxmark.com%252Fmcp%2522%257D"><img src="https://img.shields.io/badge/Install_in-VS_Code-0098FF?style=flat-square" alt="Install in VS Code"></a></p>
 
-**Claude (claude.ai and Claude Desktop):** Customize → Connectors → + Add → Add custom connector. Name it Pyxmark, paste the server URL, choose No sign in, then Add. Free plans allow one custom connector. On Team and Enterprise an owner adds it first under Organization settings → Connectors.
+**Claude (claude.ai and Claude Desktop):** Customize → Connectors → + Add → Add custom connector. Paste the server URL, click Continue, check the name (Pyxmark), choose No sign-in, then Add. Free plans allow one custom connector. On Team and Enterprise an owner adds it first under Organization settings → Connectors.
 
 **Claude Code**
 
